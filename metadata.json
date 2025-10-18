@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Job Board",
+  "description": "A modern job board where companies can post jobs and students can apply with their resumes. Features an AI-powered resume analyzer to help recruiters find the best candidates.",
+  "requestFramePermissions": []
+}
